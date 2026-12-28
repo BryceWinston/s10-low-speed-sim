@@ -1,0 +1,89 @@
+{
+  "first-eval": {
+    "rows": 110,
+    "sha256_lf": "da51476151618056c53882ef733c38057ac02274f106e60033546a29b2f03bf4"
+  },
+  "heading": {
+    "rows": 18,
+    "sha256_lf": "5ffb55109a22668aeb6415c977469b2712532826b8c7e26261b8dc628b2f2f31"
+  },
+  "holdout": {
+    "rows": 158,
+    "sha256_lf": "e9290cab50fd04e0c338aba4a13bc9eb1db6c31d4dd2495f209fa773105bea64"
+  },
+  "motion_core.hpp": "43f67f1204ed42b6cdb4666b31872b06bbe7040c223a7555c713db5202d50cf1",
+  "motion_coefficients.hpp": "b91b159718f490c3c8ec9a2a6556b4a8aaf5a08169fc182fbae8d3a0ffc97143",
+  "offline-coefficients.json": "ef2ffe5993c2bbbc78377b50bd450ee470538cc74cd0ac9850d0bd5f8f183a08",
+  "controller_f.py": "8f9577ce5aa44e0083ed77b274d3a8ef05c67a4a10383c100e0a71d55d6f2fae",
+  "eval.bin": "9d53da14f473d9e0fcc4152846246e39f29dba8d072ddb1e0f45a46dc65fd308",
+  "summary.csv": "3c133ebfaf2926f8cdf6aa2c813924fa2073b0062a9eb65452e8c68f6af2059e",
+  "cpp.jsonl": "9ce78572f8cbdd6d5e147646f43cda3da075b91765c16846d7d3970ba98400c4",
+  "six": {
+    "x86_64": {
+      "frames": 3900,
+      "outputs": 62400,
+      "maximum": 2.384185791e-07
+    },
+    "qemu_aarch64": {
+      "frames": 3900,
+      "outputs": 62400,
+      "maximum": 2.384185791e-07
+    }
+  },
+  "extended": {
+    "x86_64": {
+      "frames": 141600,
+      "outputs": 2265600,
+      "maximum": 2.384185791e-07
+    },
+    "qemu_aarch64": {
+      "frames": 141600,
+      "outputs": 2265600,
+      "maximum": 2.384185791e-07
+    }
+  },
+  "calibration": [
+    {
+      "stage": "precisionA",
+      "index": 0,
+      "score": 4.452742204439614,
+      "archived": 4.452742204439614,
+      "max_metric_change": 0.0
+    },
+    {
+      "stage": "precisionA",
+      "index": 345,
+      "score": 4.118860236120709,
+      "archived": 4.118860236120709,
+      "max_metric_change": 0.0
+    },
+    {
+      "stage": "precisionA",
+      "index": 907,
+      "score": 4.0110804641705124,
+      "archived": 4.0110804641705124,
+      "max_metric_change": 0.0
+    },
+    {
+      "stage": "balanceB",
+      "index": 0,
+      "score": 6.553192099371831,
+      "archived": 6.553192099371831,
+      "max_metric_change": 0.0
+    },
+    {
+      "stage": "balanceB",
+      "index": 1119,
+      "score": 3.9941583721664813,
+      "archived": 3.9941583721664813,
+      "max_metric_change": 0.0
+    },
+    {
+      "stage": "balanceB",
+      "index": 1457,
+      "score": 3.972869761856022,
+      "archived": 3.972869761856022,
+      "max_metric_change": 0.0
+    }
+  ]
+}

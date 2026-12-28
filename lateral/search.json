@@ -1,0 +1,12 @@
+{
+  "precisionA": {
+    "trials": 1120,
+    "seed": 712906,
+    "sha256": "40450c4c09ffa6a5d5666eeb504fb0117209a0b929186e494efbbb1d545abbb5"
+  },
+  "balanceB": {
+    "trials": 1496,
+    "seed": 31952701,
+    "sha256": "1cf9082be58a78251080dd9a5c82eecc818d6c54bb57cf989dc74e91b23fdd27"
+  }
+}
