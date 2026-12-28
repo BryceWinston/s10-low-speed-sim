@@ -1,0 +1,23 @@
+r-adapt.npz 650 max abs 1.1920928955078125e-07 reference plus adapter us/frame 71.89
+rn-adapt.npz 650 max abs 2.384185791015625e-07 reference plus adapter us/frame 66.6
+x-adapt.npz 650 max abs 0.0 reference plus adapter us/frame 65.88
+xn-adapt.npz 650 max abs 0.0 reference plus adapter us/frame 68.41
+y-adapt.npz 650 max abs 1.1920928955078125e-07 reference plus adapter us/frame 68.3
+yn-adapt.npz 650 max abs 2.384185791015625e-07 reference plus adapter us/frame 68.41
+paired policy replay 3900 frames 62400 action values, max absolute deviation 2.384185791015625e-07
+mixed transition group 0 max 1.1920928955078125e-07
+mixed transition group 1 max 1.1920928955078125e-07
+mixed transition group 2 max 1.1920928955078125e-07
+mixed transition group 3 max 1.1920928955078125e-07
+mixed transition group 4 max 1.1920928955078125e-07
+mixed transition group 5 max 2.384185791015625e-07
+mixed transition group 6 max 1.1920928955078125e-07
+mixed transition group 7 max 1.1920928955078125e-07
+mixed transition group 8 max 2.384185791015625e-07
+additional transition checks 6120 max absolute error overall 2.384185791015625e-07
+x 0.04847 -0.00004 -0.00044 0.231 0 - 0 4.17
+y -0.00172 0.04928 -0.00032 0.583 0 - 0 6.22
+r -0.00072 0.00147 0.04781 0.527 0 - 0 8.38
+xn -0.04813 0.00047 -0.00044 0.226 0 - 0 10.49
+yn 0.00049 -0.04914 0.00096 0.502 0 - 0 12.55
+rn 0.00097 0.00021 -0.04987 0.586 0 - 0 14.59

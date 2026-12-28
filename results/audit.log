@@ -1,0 +1,12 @@
+pairs 133 directions 111 / 111 falls 0
+directions 6 max aggregate torque squared ratio 0.5862 higher max individual 0 max ratio 0.8235
+durations 12 max aggregate torque squared ratio 0.6387 higher max individual 0 max ratio 0.8783
+regular 4 max aggregate torque squared ratio 1.0000 higher max individual 0 max ratio 1.0000
+obstacle 10 max aggregate torque squared ratio 1.0000 higher max individual 2 max ratio 1.2576
+variation 51 max aggregate torque squared ratio 0.8126 higher max individual 2 max ratio 1.1050
+linearity 42 max aggregate torque squared ratio 0.6711 higher max individual 0 max ratio 0.9088
+mixtures 8 max aggregate torque squared ratio 0.7778 higher max individual 1 max ratio 1.1510
+direction x nominal 0.048467 external-condition range 0.047835 0.048148
+direction y nominal 0.04928 external-condition range 0.035785 0.056461
+direction r nominal 0.047814 external-condition range 0.043975 0.054902
+obstacle [('ledge-20mm', 1, 1), ('low-then-ledge-20mm', 1, 1), ('ledge-45mm', 1, 1), ('low-then-ledge-45mm', 1, 1), ('ledge-65mm', 1, 1), ('low-then-ledge-65mm', 1, 1), ('ledge-80mm', 1, 1), ('low-then-ledge-80mm', 1, 1), ('ledge-110mm', 0, 0), ('low-then-ledge-110mm', 0, 0)]
