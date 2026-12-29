@@ -1,0 +1,10 @@
+  Machine:                           AArch64
+shapeHistory14
+PASS 304 episodes 152035 frames, 2432560 outputs, 17419 adjusted references, query max 0, output max 0
+PASS 304 episodes 152035 frames, 2432560 outputs, 17419 adjusted references, query max 0, output max 0
+shapeBlind14
+PASS 380 episodes 189880 frames, 3038080 outputs, 18492 adjusted references, query max 0, output max 0
+PASS 380 episodes 189880 frames, 3038080 outputs, 18492 adjusted references, query max 0, output max 0
+shapeFlat14
+PASS 52 episodes 25920 frames, 414720 outputs, 0 adjusted references, query max 0, output max 0
+PASS 52 episodes 25920 frames, 414720 outputs, 0 adjusted references, query max 0, output max 0

@@ -1,0 +1,4 @@
+  Machine:                           AArch64
+turnFresh547
+PASS 144 episodes 119200 frames, 1907200 outputs, 0 adjusted references, query max 0, output max 2.384185791e-07
+PASS 144 episodes 119200 frames, 1907200 outputs, 0 adjusted references, query max 0, output max 2.384185791e-07

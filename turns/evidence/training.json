@@ -1,0 +1,76 @@
+[
+ {
+  "duration": 19.6,
+  "settle": 4.0,
+  "terrain": {
+   "damping": 1.0,
+   "friction": 1.0,
+   "load": 0.0
+  },
+  "kw": {
+   "seed": 11872291,
+   "lag": 0,
+   "noise": 0.0
+  }
+ },
+ {
+  "duration": 7.2,
+  "settle": 3.91,
+  "terrain": {
+   "damping": 1.078,
+   "friction": 0.83,
+   "load": 1.71,
+   "inertia_offset": 0.004
+  },
+  "kw": {
+   "seed": 11872354,
+   "lag": 12,
+   "noise": 0.0026
+  }
+ },
+ {
+  "duration": 8.5,
+  "settle": 5.61,
+  "terrain": {
+   "damping": 0.9,
+   "friction": 1.17,
+   "load": 0.18,
+   "inertia_offset": -0.014
+  },
+  "kw": {
+   "seed": 11872417,
+   "lag": 8,
+   "noise": 0.0018
+  }
+ },
+ {
+  "duration": 7.1,
+  "settle": 5.05,
+  "terrain": {
+   "damping": 0.97,
+   "friction": 0.67,
+   "load": 1.1,
+   "inertia_offset": 0.028
+  },
+  "kw": {
+   "seed": 11872480,
+   "lag": 2,
+   "noise": 0.00051
+  }
+ },
+ {
+  "duration": 6.3,
+  "settle": 6.4,
+  "terrain": {
+   "damping": 1.04,
+   "friction": 1.08,
+   "load": 1.88,
+   "inertia_offset": 0.026
+  },
+  "kw": {
+   "seed": 11872543,
+   "lag": 5,
+   "noise": 0.0022
+  }
+ }
+]
