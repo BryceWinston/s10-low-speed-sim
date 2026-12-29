@@ -1,0 +1,7 @@
+family,row,pass_disagreement,geometry_disagreement,dx_abs_gap,effort_abs_gap
+edge,0,False,False,0,0
+edge,1,False,False,0,0
+edge,2,False,False,0,0
+edge,3,False,False,0,0
+edge,4,False,False,0,0
+flat,5,False,False,0,0

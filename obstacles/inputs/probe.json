@@ -1,0 +1,136 @@
+{
+ "sets": [
+  [
+   "edge",
+   5
+  ],
+  [
+   "flat",
+   1
+  ]
+ ],
+ "conditions": [
+  {
+   "i": 0,
+   "v": 0.467,
+   "dur": 2.4,
+   "terrain": {
+    "friction": 0.93506,
+    "inertia_offset": 0.02023,
+    "load": 1.3865,
+    "obstacle": [
+     1.1562,
+     0.3424,
+     0.02
+    ],
+    "damping": 1.10144
+   },
+   "kw": {
+    "lag": 11,
+    "noise": 0.002432,
+    "seed": 801443
+   }
+  },
+  {
+   "i": 11,
+   "v": 0.719,
+   "dur": 2.8,
+   "terrain": {
+    "friction": 0.79089,
+    "inertia_offset": 0.01924,
+    "load": 1.0859,
+    "obstacle": [
+     1.1955,
+     0.3381,
+     0.082
+    ],
+    "damping": 0.96204
+   },
+   "kw": {
+    "lag": 2,
+    "noise": 0.00136,
+    "seed": 801586
+   }
+  },
+  {
+   "i": 59,
+   "v": 0.721,
+   "dur": 0.8,
+   "terrain": {
+    "friction": 0.68343,
+    "inertia_offset": 0.00358,
+    "load": 0.8365,
+    "obstacle": [
+     1.1102,
+     0.2031,
+     0.093
+    ],
+    "damping": 0.95173
+   },
+   "kw": {
+    "lag": 8,
+    "noise": 0.001212,
+    "seed": 802210
+   }
+  },
+  {
+   "i": 84,
+   "v": 0.568,
+   "dur": 2.4,
+   "terrain": {
+    "friction": 0.8269,
+    "inertia_offset": -0.01433,
+    "load": 1.7895,
+    "obstacle": [
+     0.9623,
+     0.2826,
+     0.11
+    ],
+    "damping": 0.92882
+   },
+   "kw": {
+    "lag": 2,
+    "noise": 0.002336,
+    "seed": 802535
+   }
+  },
+  {
+   "i": 192,
+   "v": 0.606,
+   "dur": 3.4,
+   "terrain": {
+    "friction": 0.73754,
+    "inertia_offset": -0.0039,
+    "load": 0.1071,
+    "obstacle": [
+     1.2822,
+     0.2604,
+     0.122
+    ],
+    "damping": 0.87651
+   },
+   "kw": {
+    "lag": 8,
+    "noise": 0.001271,
+    "seed": 803939
+   }
+  },
+  {
+   "i": 0,
+   "terrain": {
+    "obstacle": null,
+    "friction": 0.81179,
+    "load": 0.1077,
+    "damping": 0.96335,
+    "inertia_offset": 0.01903
+   },
+   "v": 0.589,
+   "dur": 3.4,
+   "kw": {
+    "lag": 8,
+    "noise": 0.002779,
+    "seed": 861003
+   }
+  }
+ ]
+}

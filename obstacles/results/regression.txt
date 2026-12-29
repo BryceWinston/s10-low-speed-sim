@@ -1,0 +1,12 @@
+verified four sets of 54 simulated motion coefficients
+verified four sets of 54 simulated motion coefficients
+verified four sets of 54 simulated motion coefficients
+verified four sets of 54 simulated motion coefficients
+verified four sets of 54 simulated motion coefficients
+verified four sets of 54 simulated motion coefficients
+pairs 133 directions 111 / 111 falls 0
+direction x nominal 0.048467 external-condition range 0.047835 0.048148
+direction y nominal 0.049142 external-condition range 0.04114 0.057145
+direction r nominal 0.047814 external-condition range 0.043975 0.054902
+obstacle [('ledge-20mm', 1, 1), ('low-then-ledge-20mm', 1, 1), ('ledge-45mm', 1, 1), ('low-then-ledge-45mm', 1, 1), ('ledge-65mm', 1, 1), ('low-then-ledge-65mm', 1, 1), ('ledge-80mm', 1, 1), ('low-then-ledge-80mm', 1, 1), ('ledge-110mm', 0, 0), ('low-then-ledge-110mm', 0, 0)]
+additional transition checks 6120 max absolute error overall 2.384185791015625e-07

@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 816" width="1080" height="816" role="img">
+<title>Step crossing after low-speed travel</title>
+<desc>380 paired approaches. Factory passed 179, candidate passed 248. Every trial started with a +0.05 m/s request.</desc>
+<g font-family="Arial, Helvetica, sans-serif">
+<rect x="0" y="0" width="1080" height="816" fill="#ffffff"/>
+<text x="47" y="40" text-anchor="start" font-size="16" font-weight="700" fill="#0c7168">S10   /   MUJOCO 3.4.0      •      OFFLINE VALIDATION</text>
+<text x="47" y="88" text-anchor="start" font-size="32" font-weight="700" fill="#183149">Step crossing after low-speed travel</text>
+<text x="47" y="122" text-anchor="start" font-size="18" font-weight="400" fill="#53697e">380 paired approaches. Factory passed 179, candidate passed 248. Every trial started with a +0.05 m/s request.</text>
+<rect x="47" y="158" width="15" height="15" fill="#0c7168"/>
+<text x="71" y="171" text-anchor="start" font-size="16" font-weight="400" fill="#183149">Both passed  179</text>
+<rect x="280" y="158" width="15" height="15" fill="#2979af"/>
+<text x="304" y="171" text-anchor="start" font-size="16" font-weight="400" fill="#183149">Candidate only  69</text>
+<rect x="531" y="158" width="15" height="15" fill="#b45137"/>
+<text x="555" y="171" text-anchor="start" font-size="16" font-weight="400" fill="#183149">Factory only  0</text>
+<rect x="768" y="158" width="15" height="15" fill="#e3e8ec"/>
+<text x="792" y="171" text-anchor="start" font-size="16" font-weight="400" fill="#183149">Neither passed  132</text>
+<text x="47" y="224" text-anchor="start" font-size="16" font-weight="700" fill="#53697e">Height (mm)</text>
+<text x="260" y="224" text-anchor="start" font-size="16" font-weight="700" fill="#53697e">Outcome by share of approaches</text>
+<text x="911" y="224" text-anchor="end" font-size="16" font-weight="700" fill="#53697e">Factory</text>
+<text x="1026" y="224" text-anchor="end" font-size="16" font-weight="700" fill="#53697e">Candidate</text>
+<text x="47" y="270" text-anchor="start" font-size="17" font-weight="400" fill="#183149">&lt; 50</text>
+<rect x="260" y="250" width="525.93" height="28" fill="#0c7168"/>
+<text x="522.97" y="270" text-anchor="middle" font-size="16" font-weight="700" fill="#ffffff">58</text>
+<rect x="785.93" y="250" width="9.07" height="28" fill="#2979af"/>
+<text x="911" y="270" text-anchor="end" font-size="18" font-weight="400" fill="#183149">58 / 59</text>
+<text x="1026" y="270" text-anchor="end" font-size="18" font-weight="700" fill="#0c7168">59 / 59</text>
+<text x="47" y="323" text-anchor="start" font-size="17" font-weight="400" fill="#183149">50 to &lt; 65</text>
+<rect x="260" y="303" width="502.24" height="28" fill="#0c7168"/>
+<text x="511.12" y="323" text-anchor="middle" font-size="16" font-weight="700" fill="#ffffff">46</text>
+<rect x="762.24" y="303" width="21.84" height="28" fill="#2979af"/>
+<rect x="784.08" y="303" width="10.92" height="28" fill="#e3e8ec"/>
+<text x="911" y="323" text-anchor="end" font-size="18" font-weight="400" fill="#183149">46 / 49</text>
+<text x="1026" y="323" text-anchor="end" font-size="18" font-weight="700" fill="#0c7168">48 / 49</text>
+<text x="47" y="376" text-anchor="start" font-size="17" font-weight="400" fill="#183149">65 to &lt; 75</text>
+<rect x="260" y="356" width="410.17" height="28" fill="#0c7168"/>
+<text x="465.08" y="376" text-anchor="middle" font-size="16" font-weight="700" fill="#ffffff">46</text>
+<rect x="670.17" y="356" width="53.5" height="28" fill="#2979af"/>
+<text x="696.92" y="376" text-anchor="middle" font-size="16" font-weight="700" fill="#ffffff">6</text>
+<rect x="723.67" y="356" width="71.33" height="28" fill="#e3e8ec"/>
+<text x="759.33" y="376" text-anchor="middle" font-size="16" font-weight="700" fill="#53697e">8</text>
+<text x="911" y="376" text-anchor="end" font-size="18" font-weight="400" fill="#183149">46 / 60</text>
+<text x="1026" y="376" text-anchor="end" font-size="18" font-weight="700" fill="#0c7168">52 / 60</text>
+<text x="47" y="429" text-anchor="start" font-size="17" font-weight="400" fill="#183149">75 to &lt; 80</text>
+<rect x="260" y="409" width="192.05" height="28" fill="#0c7168"/>
+<text x="356.03" y="429" text-anchor="middle" font-size="16" font-weight="700" fill="#ffffff">14</text>
+<rect x="452.05" y="409" width="164.62" height="28" fill="#2979af"/>
+<text x="534.36" y="429" text-anchor="middle" font-size="16" font-weight="700" fill="#ffffff">12</text>
+<rect x="616.67" y="409" width="178.33" height="28" fill="#e3e8ec"/>
+<text x="705.83" y="429" text-anchor="middle" font-size="16" font-weight="700" fill="#53697e">13</text>
+<text x="911" y="429" text-anchor="end" font-size="18" font-weight="400" fill="#183149">14 / 39</text>
+<text x="1026" y="429" text-anchor="end" font-size="18" font-weight="700" fill="#0c7168">26 / 39</text>
+<text x="47" y="482" text-anchor="start" font-size="17" font-weight="400" fill="#183149">80 to &lt; 85</text>
+<rect x="260" y="462" width="178.33" height="28" fill="#0c7168"/>
+<text x="349.17" y="482" text-anchor="middle" font-size="16" font-weight="700" fill="#ffffff">13</text>
+<rect x="438.33" y="462" width="192.05" height="28" fill="#2979af"/>
+<text x="534.36" y="482" text-anchor="middle" font-size="16" font-weight="700" fill="#ffffff">14</text>
+<rect x="630.38" y="462" width="164.62" height="28" fill="#e3e8ec"/>
+<text x="712.69" y="482" text-anchor="middle" font-size="16" font-weight="700" fill="#53697e">12</text>
+<text x="911" y="482" text-anchor="end" font-size="18" font-weight="400" fill="#183149">13 / 39</text>
+<text x="1026" y="482" text-anchor="end" font-size="18" font-weight="700" fill="#0c7168">27 / 39</text>
+<text x="47" y="535" text-anchor="start" font-size="17" font-weight="400" fill="#183149">85 to &lt; 90</text>
+<rect x="260" y="515" width="258.87" height="28" fill="#2979af"/>
+<text x="389.44" y="535" text-anchor="middle" font-size="16" font-weight="700" fill="#ffffff">15</text>
+<rect x="518.87" y="515" width="276.13" height="28" fill="#e3e8ec"/>
+<text x="656.94" y="535" text-anchor="middle" font-size="16" font-weight="700" fill="#53697e">16</text>
+<text x="911" y="535" text-anchor="end" font-size="18" font-weight="400" fill="#183149">0 / 31</text>
+<text x="1026" y="535" text-anchor="end" font-size="18" font-weight="700" fill="#0c7168">15 / 31</text>
+<text x="47" y="588" text-anchor="start" font-size="17" font-weight="400" fill="#183149">90 to &lt; 100</text>
+<rect x="260" y="568" width="38.21" height="28" fill="#0c7168"/>
+<text x="279.11" y="588" text-anchor="middle" font-size="16" font-weight="700" fill="#ffffff">2</text>
+<rect x="298.21" y="568" width="76.43" height="28" fill="#2979af"/>
+<text x="336.43" y="588" text-anchor="middle" font-size="16" font-weight="700" fill="#ffffff">4</text>
+<rect x="374.64" y="568" width="420.36" height="28" fill="#e3e8ec"/>
+<text x="584.82" y="588" text-anchor="middle" font-size="16" font-weight="700" fill="#53697e">22</text>
+<text x="911" y="588" text-anchor="end" font-size="18" font-weight="400" fill="#183149">2 / 28</text>
+<text x="1026" y="588" text-anchor="end" font-size="18" font-weight="700" fill="#0c7168">6 / 28</text>
+<text x="47" y="641" text-anchor="start" font-size="17" font-weight="400" fill="#183149">100 to &lt; 110</text>
+<rect x="260" y="621" width="133.75" height="28" fill="#2979af"/>
+<text x="326.88" y="641" text-anchor="middle" font-size="16" font-weight="700" fill="#ffffff">10</text>
+<rect x="393.75" y="621" width="401.25" height="28" fill="#e3e8ec"/>
+<text x="594.38" y="641" text-anchor="middle" font-size="16" font-weight="700" fill="#53697e">30</text>
+<text x="911" y="641" text-anchor="end" font-size="18" font-weight="400" fill="#183149">0 / 40</text>
+<text x="1026" y="641" text-anchor="end" font-size="18" font-weight="700" fill="#0c7168">10 / 40</text>
+<text x="47" y="694" text-anchor="start" font-size="17" font-weight="400" fill="#183149">≥ 110</text>
+<rect x="260" y="674" width="76.43" height="28" fill="#2979af"/>
+<text x="298.21" y="694" text-anchor="middle" font-size="16" font-weight="700" fill="#ffffff">5</text>
+<rect x="336.43" y="674" width="458.57" height="28" fill="#e3e8ec"/>
+<text x="565.71" y="694" text-anchor="middle" font-size="16" font-weight="700" fill="#53697e">30</text>
+<text x="911" y="694" text-anchor="end" font-size="18" font-weight="400" fill="#183149">0 / 35</text>
+<text x="1026" y="694" text-anchor="end" font-size="18" font-weight="700" fill="#0c7168">5 / 35</text>
+<rect x="47" y="717" width="978" height="1" fill="#dce4e7"/>
+<text x="47" y="749" text-anchor="start" font-size="17" font-weight="400" fill="#53697e">A pass requires no simulated fall and forward travel beyond the far edge plus 0.46 m.</text>
+<text x="47" y="780" text-anchor="start" font-size="16" font-weight="400" fill="#53697e">Sensors, loads and geometry vary within each height range. Bars are not a hardware success probability.</text>
+</g>
+</svg>

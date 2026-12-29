@@ -1,0 +1,2 @@
+x86_64  PASS 304 episodes 152035 frames, 2432560 outputs, 17419 adjusted references, query max 0, output max 0
+AArch64 (QEMU)  PASS 304 episodes 152035 frames, 2432560 outputs, 17419 adjusted references, query max 0, output max 0
